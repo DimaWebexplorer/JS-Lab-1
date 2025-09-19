@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Авторизация</title>
+</head>
+<body>
+<div class="container">
+    <form class="form">
+        <h2 class="form__title">Форма авторизации</h2>
+        <div class="form__credentials">
+            <label for="username">Имя пользователя:</label>
+            <input type="text" id="username" name="username" required>
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form__buttons">
+            <button class="form__buttons-btn form__buttons-btn_google" type="button">Войти через Google</button>
+            <button class="form__buttons-btn form__buttons-btn_facebook" type="button">Войти через Facebook</button>
+        </div>
+        <button class="form__button" type="submit">Отправить форму</button>
+    </form>
+</div>
+</body>
+</html>

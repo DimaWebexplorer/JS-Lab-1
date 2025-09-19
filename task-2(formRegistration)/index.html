@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Регистрация</title>
+</head>
+<body>
+<div class="container">
+    <form class="form">
+        <h2 class="form__title">Форма регистрации</h2>
+        <div class="form__credentials">
+            <label for="username">Имя пользователя:</label>
+            <input type="text" id="username" name="username" required>
+            <label for="e-mail">Электронная почта:</label>
+            <input type="email" id="e-mail" name="e-mail" required>
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required>
+            <label for="suggest">Ознакомлен(а) с EULA:</label>
+            <input type="checkbox" id="suggest" name="suggest" required>
+        </div>
+        <button class="form__button" type="submit">Отправить форму</button>
+    </form>
+</div>
+</body>
+</html>
